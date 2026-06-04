@@ -1,0 +1,2 @@
+bleak>=0.22
+pyobjc-framework-Cocoa>=10.0
